@@ -1,0 +1,20 @@
+{
+  "criterion": "3% / 2 mm",
+  "dimensions": 3,
+  "local_gamma": false,
+  "global_normalisation": "reference maximum dose",
+  "lower_percent_dose_cutoff": 10,
+  "interp_fraction": 10,
+  "max_gamma": 1.1,
+  "skip_once_passed": true,
+  "nonfinite_eligible_voxels": "failure",
+  "dose_scaling_reference": 1,
+  "dose_scaling_evaluation": 1,
+  "patients": 10,
+  "comparisons": 30,
+  "reference": "Dose recalculated on CT-like images derived from corresponding full-view CBCT",
+  "registration": "Existing physical alignment; no new registration",
+  "regions": "overall, each clinical target, and all-target PTV union",
+  "aggregation": "Equal patient weights, sample variance and SD (ddof=1)",
+  "source_data": "Underlying dose grids and masks are not included"
+}

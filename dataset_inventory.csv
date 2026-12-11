@@ -1,5 +1,6 @@
 file,data_rows
 clinical/dice_per_case.csv,150
+clinical/gamma_3pct2mm_per_case.csv,228
 clinical/gamma_per_case.csv,228
 clinical/registration_per_case.csv,384
 clinical/registration_per_scan.csv,2028
@@ -10,6 +11,7 @@ simulated/gamma_per_case.csv,5265
 simulated/image_quality_per_case.csv,945
 simulated/image_quality_per_scan.csv,960
 simulated/image_quality_per_slice.csv,82290
+summaries/clinical_gamma_3pct2mm_summary.csv,45
 summaries/clinical_gamma_summary.csv,6
 summaries/dice_paired_tests.csv,3
 summaries/dice_summary.csv,4

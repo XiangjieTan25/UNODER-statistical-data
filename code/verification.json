@@ -1,0 +1,10 @@
+{
+  "original_architecture_max_abs_error": 0.0,
+  "strict_state_dict_compatible": true,
+  "generator_and_discriminator_backward": "passed",
+  "train_cli": "passed",
+  "inference_cli": "passed",
+  "torch": "2.12.0",
+  "synthetic_data_only": true,
+  "gamma_synthetic_identical_doses": "3 regions, 125/125 passed in each (3% / 2 mm)"
+}
